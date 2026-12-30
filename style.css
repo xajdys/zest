@@ -39,6 +39,11 @@ nav {
     font-weight: 800;
 }
 
+main {
+    max-width: 1200px;
+    margin-inline: auto;
+}
+
 /* hero */
 .hero {
     display: flex;
@@ -114,5 +119,9 @@ nav {
 
     .hero-image {
         flex: 1.1;
+    }
+
+    body {
+        padding-inline: 36px;
     }
 }
