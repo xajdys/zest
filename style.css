@@ -13,7 +13,7 @@
 
 body {
     font-family: Arial, Helvetica, sans-serif;
-    padding: 1rem 30px;
+    padding: 1rem 16px;
     background-color: var(--color-bg);
     color: var(--color-text);
 }
@@ -100,4 +100,19 @@ nav {
 .hero-button:focus-visible {
     outline: 3px solid var(--color-yellow);
     outline-offset: 4px;
+}
+
+@media (min-width: 768px) {
+    .hero {
+        flex-direction: row;
+        align-items: center;
+    }
+
+    .hero-content {
+        flex: 0.9;
+    }
+
+    .hero-image {
+        flex: 1.1;
+    }
 }
