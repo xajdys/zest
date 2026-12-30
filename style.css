@@ -48,12 +48,56 @@ nav {
 
 .hero-image img {
     width: 100%;
-    height: auto;
+    height: 280px;
     display: block;
+    object-fit: cover;
 }
 
 .hero-image {
     background-color: var(--color-yellow);
     border-radius: 16px;
     overflow: hidden;
+}
+
+.eyebrow {
+    color: var(--color-leaf);
+    font-size: 0.8rem;
+    font-weight: 700;
+    text-align: center;
+    letter-spacing: 5px;
+    margin-block: 1rem;
+}
+
+.hero h1 {
+    color: var(--color-green);
+    font-size: 2.5rem;
+    line-height: 1.15;
+    margin-bottom: 1rem;
+}
+
+.hero-description {
+    color: var(--color-text);
+    font-size: 1rem;
+    line-height: 1.7;
+    margin-bottom: 1.5rem;
+}
+
+.hero-button {
+    display: inline-block;
+    background-color: var(--color-green);
+    color: white;
+    text-decoration: none;
+    padding: 14px 24px;
+    border-radius: 8px;
+    font-weight: 700;
+    transition: background-color 0.2s ease;
+}
+
+.hero-button:hover {
+    background-color: var(--color-leaf);
+}
+
+.hero-button:focus-visible {
+    outline: 3px solid var(--color-yellow);
+    outline-offset: 4px;
 }
